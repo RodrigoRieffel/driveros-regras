@@ -1,0 +1,25 @@
+{
+  "versao": 8,
+  "padraoValor": "(?<![A-Za-z])R\\s?[\\$S]\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2}|\\d+(?:[.,]\\d{1,2})?)",
+  "padroesTrecho": [
+    "(?:(?<h>[0-9Il|]{1,2})\\s*h(?:oras?)?(?![a-df-z])\\s*(?:[e&]\\s*)?)?(?<min>\\d+(?:[.,]\\d+)?)\\s*min(?:utos?)?\\s*\\(\\s*(?:(?<km>\\d+(?:[.,]\\d+)?)\\s*km|(?<m>\\d+)\\s*m)\\s*\\)",
+    "(?:(?<h>[0-9Il|]{1,2})[ \\t]*h(?:oras?)?(?![a-df-z])[ \\t]*(?:[e&][ \\t]*)?)?(?:(?<min>\\d+(?:[.,]\\d+)?)[ \\t]*min(?:utos?)?[ \\t]*[•·|–*°.-]?|[•·|–*°-])[ \\t]*(?<km>\\d+(?:[.,]\\d+)?)[ \\t]*km\\b",
+    "(?<km>\\d+(?:[.,]\\d+)?)\\s*km\\s*[-–·|,]?\\s*(?<min>\\d+(?:[.,]\\d+)?)\\s*min(?:utos?)?"
+  ],
+  "palavrasRisco": [
+    "area de risco"
+  ],
+  "rotulosIgnorados": [
+    "ganhos de hoje",
+    "ganhos hoje",
+    "ganhos da semana",
+    "ganhos desta semana",
+    "saldo",
+    "carteira",
+    "meta do dia",
+    "tarifa base",
+    "incluido",
+    "incl",
+    "por espera"
+  ]
+}
