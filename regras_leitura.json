@@ -1,5 +1,5 @@
 {
-  "versao": 8,
+  "versao": 9,
   "padraoValor": "(?<![A-Za-z])R\\s?[\\$S]\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2}|\\d+(?:[.,]\\d{1,2})?)",
   "padroesTrecho": [
     "(?:(?<h>[0-9Il|]{1,2})\\s*h(?:oras?)?(?![a-df-z])\\s*(?:[e&]\\s*)?)?(?<min>\\d+(?:[.,]\\d+)?)\\s*min(?:utos?)?\\s*\\(\\s*(?:(?<km>\\d+(?:[.,]\\d+)?)\\s*km|(?<m>\\d+)\\s*m)\\s*\\)",
@@ -20,6 +20,19 @@
     "tarifa base",
     "incluido",
     "incl",
-    "por espera"
+    "por espera",
+    "inclusa",
+    "incluso",
+    "incluida"
+  ],
+  "rotulosMoto": [
+    "moto",
+    "uber moto",
+    "ubermoto",
+    "99 moto",
+    "99moto",
+    "99 moto pop",
+    "corrida de moto",
+    "viagem de moto"
   ]
 }
