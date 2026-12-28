@@ -1,5 +1,5 @@
 {
-  "versao": 11,
+  "versao": 12,
   "padraoValor": "(?<![A-Za-z])R\\s?[\\$S]\\s*(\\d{1,3}(?:\\.\\d{3})*,\\d{2}|\\d+(?:[.,]\\d{1,2})?)",
   "padroesTrecho": [
     "(?:(?<h>[0-9Il|]{1,2})\\s*h(?:oras?)?(?![a-df-z])\\s*(?:[e&]\\s*)?)?(?<min>\\d+(?:[.,]\\d+)?)\\s*min(?:utos?)?\\s*\\(\\s*(?:(?<km>\\d+(?:[.,]\\d+)?)\\s*km|(?<m>\\d+)\\s*m)\\s*\\)",
@@ -45,13 +45,55 @@
     "modo destino"
   ],
   "corrida": {
-    "versao": 1,
+    "versao": 3,
     "frasesEmCorrida": [
+      "usuario notificado",
+      "encontro com",
+      "embarcando passageiro",
+      "chegue antes de",
+      "cheguei no embarque",
+      "se precisar contate o passageiro",
+      "iniciar com pin",
+      "iniciar uberx",
+      "iniciar uber x",
+      "iniciar comfort",
+      "iniciar black",
+      "iniciar business",
+      "iniciar electric",
+      "iniciar eletrico",
+      "iniciar green",
+      "iniciar priority",
+      "iniciar prioridade",
+      "iniciar flash",
+      "iniciar moto",
+      "iniciar taxi",
+      "iniciar pet",
+      "iniciar juntos",
+      "iniciar uber",
+      "encerrar uberx",
+      "encerrar uber x",
+      "encerrar comfort",
+      "encerrar black",
+      "encerrar business",
+      "encerrar electric",
+      "encerrar eletrico",
+      "encerrar green",
+      "encerrar priority",
+      "encerrar prioridade",
+      "encerrar flash",
+      "encerrar moto",
+      "encerrar taxi",
+      "encerrar pet",
+      "encerrar juntos",
+      "encerrar uber",
+      "concluir viagem",
+      "concluir corrida",
       "iniciar viagem",
       "iniciar corrida",
       "a caminho do passageiro",
       "indo buscar",
       "cheguei ao local",
+      "cheguei no local",
       "chegou ao local de embarque",
       "aguardando passageiro",
       "aguardando o passageiro",
@@ -69,6 +111,8 @@
       "corrida concluida",
       "viagem encerrada",
       "corrida encerrada",
+      "como foi a viagem",
+      "avaliar usuario",
       "avalie o passageiro",
       "avaliar passageiro"
     ],
@@ -78,6 +122,10 @@
       "cancelou a viagem",
       "cancelou a corrida",
       "passageiro cancelou"
+    ],
+    "frasesProcura": [
+      "procurando viagens",
+      "buscando"
     ]
   }
 }
